@@ -1,2 +1,2 @@
-# new-fsociety-blocker
-like pls
+pass:fsocietyhack
+have fun👍
